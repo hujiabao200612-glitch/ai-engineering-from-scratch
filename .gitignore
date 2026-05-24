@@ -56,3 +56,8 @@ mlruns/
 
 .link-cache.json
 .claude/
+
+# Model checkpoint files
+*.pt
+*.pth
+*.safetensors
